@@ -6,7 +6,6 @@ Saya **Muhammad Rizkiana Pratama** dengan **NIM 2404421** mengerjakan Tugas Prak
 Aplikasi ini merupakan program **manajemen data CRUD** berbasis **Java Swing GUI**.  
 Pengguna dapat menambahkan, mengubah, dan menghapus data produk dengan atribut seperti ID, nama, harga, kategori, dan kondisi (baru/bekas).
 
----
 
 ## Desain Program (Konsep OOP)
 
@@ -43,10 +42,10 @@ Fungsi:
 **Cancel / Clear Form** Mengosongkan semua input form
 **Tabel Produk** Menampilkan seluruh data produk dengan kolom: No, ID, Nama, Harga, Kategori, Kondisi
 
----
 
 ## Tampilan UI
 
+<img width="911" height="743" alt="Screenshot 2025-10-07 152851" src="https://github.com/user-attachments/assets/7c68faad-85cc-4e79-acbf-d21e618f2808" />
 
 
 ## Penjelasan Alur Program
@@ -77,4 +76,6 @@ Tombol Cancel / Clear digunakan untuk mengosongkan semua field input.
 
 
 ## Dokumentasi
+
+![Animation](https://github.com/user-attachments/assets/ca9d2d38-6c3b-42d3-a0c7-58dc97f56c25)
 
