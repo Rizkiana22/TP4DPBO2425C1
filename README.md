@@ -77,5 +77,6 @@ Tombol Cancel / Clear digunakan untuk mengosongkan semua field input.
 
 ## Dokumentasi
 
-![Animation](https://github.com/user-attachments/assets/ca9d2d38-6c3b-42d3-a0c7-58dc97f56c25)
+![Animation](https://github.com/user-attachments/assets/122eedc6-6e3b-43a5-ab3f-b18fe2e9b6cf)
+
 
