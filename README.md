@@ -17,7 +17,7 @@ Kelas ini merepresentasikan **entitas produk** dengan atribut:
 - `id` → ID unik produk  
 - `nama` → nama produk  
 - `harga` → harga produk (tipe `double`)  
-- `kategori` → kategori produk (misalnya Elektronik, Makanan, dsb.)  
+- `kategori` → kategori produk (misalnya "Laptop", Smartphone, Aksesoris, Komponen, Perangkat Rumah Tangga, dsb.)  
 - `kondisi` → status produk (`Baru` atau `Bekas`)
 
 Kelas ini memiliki:

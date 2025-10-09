@@ -70,7 +70,7 @@ public class ProductMenu extends JFrame {
         titleLabel.setFont(titleLabel.getFont().deriveFont(Font.BOLD, 20f));
 
         // atur isi combo box
-        String[] kategoriData = {"???", "Elektronik", "Makanan", "Minuman", "Pakaian", "Alat Tulis"};
+        String[] kategoriData = {"???", "Laptop", "Smartphone", "Aksesoris", "Komponen", "Perangkat Rumah Tangga", "Lainnya"};
         kategoriComboBox.setModel((new DefaultComboBoxModel<>(kategoriData)));
 
         // group radio button kondisi untuk memastikan hanya satu yang bisa dipilih
@@ -265,20 +265,22 @@ public class ProductMenu extends JFrame {
 
     // panggil prosedur ini untuk mengisi list produk
     private void populateList() {
-        listProduct.add(new Product("P001", "Laptop Asus", 8500000.0, "Elektronik", "Bekas"));
-        listProduct.add(new Product("P002", "Mouse Logitech", 350000.0, "Elektronik", "Baru"));
-        listProduct.add(new Product("P003", "Keyboard Mechanical", 750000.0, "Elektronik", "Bekas"));
-        listProduct.add(new Product("P004", "Roti Tawar", 15000.0, "Makanan", "Baru"));
-        listProduct.add(new Product("P005", "Susu UHT", 12000.0, "Minuman", "Baru"));
-        listProduct.add(new Product("P006", "Kemeja Putih", 125000.0, "Pakaian", "Baru"));
-        listProduct.add(new Product("P007", "Celana Jeans", 200000.0, "Pakaian", "Bekas"));
-        listProduct.add(new Product("P008", "Pensil 2B", 3000.0, "Alat Tulis", "Baru"));
-        listProduct.add(new Product("P009", "Buku Tulis", 8000.0, "Alat Tulis", "Baru"));
-        listProduct.add(new Product("P010", "Air Mineral", 5000.0, "Minuman", "Baru"));
-        listProduct.add(new Product("P011", "Smartphone Samsung", 4500000.0, "Elektronik", "Bekas"));
-        listProduct.add(new Product("P012", "Kue Brownies", 25000.0, "Makanan", "Baru"));
-        listProduct.add(new Product("P013", "Jaket Hoodie", 180000.0, "Pakaian", "Baru"));
-        listProduct.add(new Product("P014", "Pulpen Gel", 5000.0, "Alat Tulis", "Baru"));
-        listProduct.add(new Product("P015", "Teh Botol", 8000.0, "Minuman", "Baru"));
+        listProduct.add(new Product("E001", "Laptop Asus ROG Strix G15", 18500000.0, "Laptop", "Baru"));
+        listProduct.add(new Product("E002", "Laptop Lenovo ThinkPad X1", 14900000.0, "Laptop", "Bekas"));
+        listProduct.add(new Product("E003", "Smartphone Samsung S23 Ultra", 17900000.0, "Smartphone", "Baru"));
+        listProduct.add(new Product("E004", "Smartphone iPhone 14 Pro", 19900000.0, "Smartphone", "Bekas"));
+        listProduct.add(new Product("E005", "Mouse Logitech MX Master 3", 1350000.0, "Aksesoris", "Baru"));
+        listProduct.add(new Product("E006", "Keyboard Razer BlackWidow", 1750000.0, "Aksesoris", "Bekas"));
+        listProduct.add(new Product("E007", "Headset HyperX Cloud II", 1200000.0, "Aksesoris", "Baru"));
+        listProduct.add(new Product("E008", "Monitor LG Ultragear 27", 4250000.0, "Komponen", "Baru"));
+        listProduct.add(new Product("E009", "SSD Samsung 980 PRO 1TB", 1650000.0, "Komponen", "Baru"));
+        listProduct.add(new Product("E010", "RAM Corsair Vengeance 16GB", 950000.0, "Komponen", "Bekas"));
+        listProduct.add(new Product("E011", "Smart TV LG OLED 55", 9500000.0, "Perangkat Rumah Tangga", "Baru"));
+        listProduct.add(new Product("E012", "Kulkas Samsung Inverter 2 Pintu", 5200000.0, "Perangkat Rumah Tangga", "Bekas"));
+        listProduct.add(new Product("E013", "Mesin Cuci Sharp Front Load", 4600000.0, "Perangkat Rumah Tangga", "Baru"));
+        listProduct.add(new Product("E014", "Speaker Bluetooth JBL Charge 5", 2200000.0, "Aksesoris", "Baru"));
+        listProduct.add(new Product("E015", "Proyektor Epson EB-X06", 5500000.0, "Lainnya", "Bekas"));
+        listProduct.add(new Product("E016", "Drone DJI Mini 3 Pro", 12500000.0, "Lainnya", "Baru"));
     }
+
 }
